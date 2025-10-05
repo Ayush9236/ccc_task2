@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registration Form</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav>
+    <ul>
+      <li><a href="index.html" class="active">Registration Form</a></li>
+      <li><a href="carousel.html">Carousel</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <h2>Registration Form</h2>
+    <form id="registrationForm">
+      <label>Name:</label>
+      <input type="text" id="name" placeholder="Enter your name" />
+
+      <label>Email:</label>
+      <input type="email" id="email" placeholder="Enter your email" />
+
+      <label>Contact Number:</label>
+      <input type="number" id="contact" placeholder="Enter contact number" />
+
+      <label>Gender:</label>
+      <select id="gender">
+        <option value="">Select</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+      </select>
+      <label>Password:</label>
+      <input type="password" id="password" placeholder="Enter password" />
+
+      <label>Confirm Password:</label>
+      <input type="password" id="confirmPassword" placeholder="Confirm password" />
+
+      <button type="submit">Register</button>
+    </form>
+    <p id="errorMsg"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
